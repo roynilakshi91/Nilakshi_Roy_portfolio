@@ -32,9 +32,9 @@
   },
   "personalInfo": {
     "name": "Nilakshi Roy",
-    "title": "Product & Business Analytics | KPI Development, Experimentation, Machine Learning & AI",
+    "title": "",
     "location": "San Jose, CA",
-    "bio": "I help product and business teams make better decisions through analytics, experimentation, and machine learning. With experience across TikTok, Google, Apple, and AIG, I've built production ML models that reduced chargeback rates from 4% to 1.6%, brought daily customer complaints down from 1,400 to 690, supported experimentation programs that achieved a 94% campaign success rate, and developed AI automation workflows that reduced manual analytical effort by 86%."
+    "bio": "I help product and business teams decide better through analytics, experimentation, and ML. Across TikTok, Google, Apple, and AIG, my models cut chargebacks 60% and complaints 51%, my experimentation drove 94% campaign success, and my AI workflows automated 86% of manual effort."
   },
   "contactInfo": {
     "email": "roynilakshiwork@gmail.com",
@@ -149,12 +149,13 @@
         "Agentic AI and Automation"
       ],
       "keyResponsibilities": [
-        "Conducted exploratory data analysis across large-scale datasets; built end-to-end data pipelines and 20+ interactive dashboards with real-time metric monitoring.",
-        "Built behavioral prediction models using CatBoost on product usage, engagement, and account-level signals; validated through A/B testing and champion-challenger frameworks, achieving 98% precision.",
-        "Built agentic AI workflows using Claude and MCP for automated data retrieval, performance analysis, KPI monitoring, trend identification, and reporting, improving time efficiency by 86%.",
-        "Conducted customer segmentation and cohort analysis; applied causal inference and experimentation to evaluate feature impact, contributing to approximately 20% increase in global creator participation in U.S. campaigns.",
-        "Developed a device trust layer using TF-IDF and gradient boosting, increasing revenue by $11K/day."
-      ]
+"Developed behavioral prediction models using CatBoost on product usage, engagement, and account-level signals, reducing daily customer complaints from 1,400 to 690 and chargeback rates from 4% to 1.6% within five weeks, while maintaining false-positive rates below 0.01% through A/B testing and champion-challenger evaluation.",
+"Developed a device trust layer using TF-IDF and gradient boosting to generate confidence scores, prioritize trusted requests, improve user experience, and generate $11K in incremental daily revenue.",
+"Applied customer segmentation, cohort analysis, funnel analysis, causal inference, and experimentation to evaluate product and campaign performance, contributing to a 20% increase in creator participation in U.S. campaigns and a 94% campaign success rate.",
+"Applied LLM-based content classification and rule-based models to identify abnormal live rooms, suspicious recharge and gifting activity, and coordinated cross-regional behavior, preventing $1.7M in chargeback losses.",
+"Built agentic AI workflows using Claude and MCP to automate data retrieval, performance analysis, KPI monitoring, trend identification, regression checks, and reporting, reducing manual effort by 86% (15+ hours per week).",
+"Architected automated fake-creator detection and enforcement pipelines using registration, content, and behavioral signals combined with LLM-based classification, identifying 650 creators and blocking 12K fake registrations per week."
+]
     },
     {
       "id": "2",
