@@ -34,7 +34,7 @@
     "name": "Nilakshi Roy",
     "title": "",
     "location": "San Jose, CA",
-    "bio": "I help product and business teams decide better through analytics, experimentation, and ML. Across TikTok, Google, Apple, and AIG, my models cut chargebacks 60% and complaints 51%, my experimentation drove 94% campaign success, and my AI workflows automated 86% of manual effort."
+    "bio": "I help product and business teams make better decisions through analytics, experimentation, and machine learning. With 5+ years of experience, I develop predictive models, design experiments to evaluate product and business outcomes, and build AI-powered workflows that make analytical processes more efficient."
   },
   "contactInfo": {
     "email": "roynilakshiwork@gmail.com",
@@ -149,12 +149,21 @@
         "Agentic AI and Automation"
       ],
       "keyResponsibilities": [
-"Developed behavioral prediction models using CatBoost on product usage, engagement, and account-level signals, reducing daily customer complaints from 1,400 to 690 and chargeback rates from 4% to 1.6% within five weeks, while maintaining false-positive rates below 0.01% through A/B testing and champion-challenger evaluation.",
-"Developed a device trust layer using TF-IDF and gradient boosting to generate confidence scores, prioritize trusted requests, improve user experience, and generate $11K in incremental daily revenue.",
-"Applied customer segmentation, cohort analysis, funnel analysis, causal inference, and experimentation to evaluate product and campaign performance, contributing to a 20% increase in creator participation in U.S. campaigns and a 94% campaign success rate.",
-"Applied LLM-based content classification and rule-based models to identify abnormal live rooms, suspicious recharge and gifting activity, and coordinated cross-regional behavior, preventing $1.7M in chargeback losses.",
-"Built agentic AI workflows using Claude and MCP to automate data retrieval, performance analysis, KPI monitoring, trend identification, regression checks, and reporting, reducing manual effort by 86% (15+ hours per week).",
-"Architected automated fake-creator detection and enforcement pipelines using registration, content, and behavioral signals combined with LLM-based classification, identifying 650 creators and blocking 12K fake registrations per week."
+"Analyzed U.S. campaign performance through cohort and funnel drop-off analysis, applying causal inference and A/B testing to evaluate campaign effectiveness and user engagement, contributing to a 94% campaign success rate and 20% increase in user participation.",
+
+"Built agentic AI workflows using Claude, MCP and prompt engineering to automate data retrieval, performance analysis, KPI monitoring, regression checks and reporting, reducing manual effort by 86% and saving 15+ hours per week.",
+
+"Developed predictive machine learning models using CatBoost and user behavior signals, optimizing model performance and decision thresholds to reduce daily user complaints from 1,400 to 690 (51%) and lower loss rates from 4% to 1.6% within five weeks, while maintaining false-positive rates below 0.01% through a champion-challenger framework and threshold tuning.",
+
+"Designed an ML-based classification framework using TF-IDF text vectorization and gradient boosting to generate confidence scores and prioritize high-confidence requests, improving VIP user experience and driving $3M/month in incremental revenue.",
+
+"Owned the end-to-end analytics and ML framework for TikTok's PGC (Professionally Generated Content) business, covering data pipelines, KPI definition, model development and experimentation.",
+
+"Applied LLM-based content classification and rule-based models to analyze live-room activity and transaction patterns, identify anomalies and protect legitimate user experiences, preventing $1.7M in losses.",
+
+"Developed automated classification pipelines using registration, content and behavioral signals to identify policy-violating creator activity and fake registrations, flagging 650 creators and blocking 12K fake registrations weekly at nearly 100% precision.",
+
+"Conducted exploratory data analysis across large-scale datasets, developed end-to-end data pipelines, and built 20+ interactive dashboards with real-time alerts for KPI monitoring and performance tracking, while collaborating with cross-functional teams."
 ]
     },
     {
