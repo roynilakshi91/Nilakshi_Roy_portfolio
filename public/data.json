@@ -34,7 +34,7 @@
     "name": "Nilakshi Roy",
     "title": "",
     "location": "San Jose, CA",
-    "bio": "I help product and business teams make better decisions through analytics, experimentation, and machine learning. With 5+ years of experience, I develop predictive models, design experiments to evaluate product and business outcomes, and build AI-powered workflows that make analytical processes more efficient."
+    "bio": "I help product and business teams make better decisions through analytics, experimentation, and ML. With 5+ years of experience in data science and analytics, I develop predictive models, design experiments to measure outcomes, and build AI-powered workflows that streamline analytical processes. I am passionate about leveraging data to drive business growth and create better user experiences."
   },
   "contactInfo": {
     "email": "roynilakshiwork@gmail.com",
@@ -43,7 +43,7 @@
     "twitter": "",
     "github": "https://github.com/roynilakshi91",
     "website": "https://roynilakshi91.github.io/Nilakshi_Roy_portfolio/",
-    "resume": "./Nilakshi_Roy_Resume.pdf"
+    "resume": "./Nilakshi_Roy_Resume_2.pdf"
   },
   "skills": {
     "languages": [
@@ -146,6 +146,7 @@
         "Machine Learning",
         "Tableau",
         "Spark",
+        "Experimentations",
         "Agentic AI and Automation"
       ],
       "keyResponsibilities": [
